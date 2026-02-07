@@ -1,0 +1,10 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const movie_controller_1 = require("../controllers/movie.controller");
+const movie_controller_2 = require("../controllers/movie.controller");
+const router = (0, express_1.Router)();
+router.get("/popular", movie_controller_1.popularMovies);
+router.get("/search", movie_controller_1.searchMoviesController);
+router.get("/:id", movie_controller_2.getMovieByIdController);
+exports.default = router;
